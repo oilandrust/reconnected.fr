@@ -27,9 +27,9 @@ I offer somatic therapy informed by the Hakomi method. It allows you to gently r
 
 - There's something painful about relationships
 - It's hard to trust people, or you fall for people who hurt you
-- You're not sure what you want when you're in connection
+- It's hard to feel yourself and know what you want when you're in connection
+- When it gets close, you get anxious, or withdraw and close down
 - You're talking to someone new you like and suddenly start feeling heavy and sad
-- It's hard to feel yourself when you're in connection
 - You abandon yourself to have connection and later regret it
 - You get stuck in your head and look for what to say when you're on a date
 
@@ -93,7 +93,7 @@ My practice is informed by the Hakomi method and draws on Focusing, attachment-b
 
 ## About me
 
-I'm Olivier Rouiller. After ten years as a software engineer in video games and fifteen years living around Europe (Germany, Sweden), I now dedicate myself to this work. I have a Bachelor's in psychology from the University of Strasbourg, and I am training in the Hakomi method with the Hakomi Institute of California.
+I'm Olivier Rouiller. After ten years as a software engineer in video games and fifteen years living around Europe (Germany, Sweden), I now dedicate myself to this work. I have a Bachelor's in psychology from the University of Strasbourg, and I am training in the Hakomi method with the Hakomi Institute of California; I also assist with their training.
 
 [More about me](/en/about/)
 :::

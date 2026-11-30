@@ -39,21 +39,21 @@ Content/
 
 Write `::: name` … `:::` in a page. Inside a block, `## Heading` is the section title, a line made only of links becomes buttons (first is primary), and an image embed `![[file.webp]]` is the section image.
 
-| Block | Content |
-| --- | --- |
-| `hero` | Optional eyebrow line, `# H1`, optional `## subtitle`, text, optional image, buttons. |
-| `split` | Text beside an image. Put the image before the heading to place it on the left. |
-| `checklist` | Title, intro, `- item` list (leaf cards). |
-| `facts` | `- **Label** · value` list. An optional `map: address` line adds a Google Maps embed on the right. |
-| `cards` | `### Card` sections, or `- **Lead** · text` items. |
-| `steps` | Numbered `1.` list. |
-| `pricing` | `### Tier`, a `**40 €** / séance` line, description. Text after `---` is a note under the tiers. |
-| `timeline` | `- **Date** · entry` list. |
-| `faq` | `### Question` followed by the answer. Also emits FAQPage JSON-LD. |
-| `testimonials` | `### Name` followed by a `> quote`. |
-| `notice` | Highlighted note. |
-| `cta` | Dark closing band with a title, text and buttons. |
-| `calendly` | Title and text above the booking chooser (`contact.events` in config). |
-| `contact` | `- **Label** · [link](#email)` contact methods beside a message form posting to `contact.form` (mailto fallback when empty). |
+| Block          | Content                                                                                                                      |
+| -------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| `hero`         | Optional eyebrow line, `# H1`, optional `## subtitle`, text, optional image, buttons.                                        |
+| `split`        | Text beside an image. Put the image before the heading to place it on the left.                                              |
+| `checklist`    | Title, intro, `- item` list (leaf cards).                                                                                    |
+| `facts`        | `- **Label** · value` list. An optional `map: address` line adds a Google Maps embed on the right.                           |
+| `cards`        | `### Card` sections, or `- **Lead** · text` items.                                                                           |
+| `steps`        | Numbered `1.` list.                                                                                                          |
+| `pricing`      | `### Tier`, a `**50 €** / séance` line, description. Text after `---` is a note under the tiers.                             |
+| `timeline`     | `- **Date** · entry` list.                                                                                                   |
+| `faq`          | `### Question` followed by the answer. Also emits FAQPage JSON-LD.                                                           |
+| `testimonials` | `### Name` followed by a `> quote`.                                                                                          |
+| `notice`       | Highlighted note.                                                                                                            |
+| `cta`          | Dark closing band with a title, text and buttons.                                                                            |
+| `calendly`     | Title and text above the booking chooser (`contact.events` in config).                                                       |
+| `contact`      | `- **Label** · [link](#email)` contact methods beside a message form posting to `contact.form` (mailto fallback when empty). |
 
 Each block has a parser in `src/reconnected/lib/parse.ts` and a component in `src/reconnected/components/`. Register new ones in `src/reconnected/index.ts`.
