@@ -608,7 +608,6 @@
   }
 
   [data-template="reconnected"] .rc-hero__media {
-    order: -1;
     width: min(70%, 18rem);
   }
 }
