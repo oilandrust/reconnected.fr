@@ -1,10 +1,11 @@
 ---
 title: Home
 lang: en
-description: "Body-centered, mindfulness-based sessions online in English or French. 50-minute sessions on a €50–80 sliding scale. Book a free 20-minute discovery call."
+description: "Somatic therapy online for Relational Work, european time. 50-minute sessions on a €50–80 sliding scale. Book a free 20-minute discovery call."
 seo:
-  title: "Hakomi-Informed Somatic Therapy Online – Olivier Rouiller"
+  title: "Hakomi-Informed Somatic and Relational Therapy Online – Olivier Rouiller"
   schema: service
+  image: /content-assets/Assets/deco-ricardomoura.webp
 ---
 
 ::: hero
@@ -26,7 +27,6 @@ I offer somatic therapy informed by the Hakomi method. It allows you to gently r
 ## You might recognize yourself here
 
 - There's something painful about relationships
-- It's hard to trust people, or you fall for people who hurt you
 - It's hard to feel yourself and know what you want when you're in connection
 - When it gets close, you get anxious, or withdraw and close down
 - You're talking to someone new you like and suddenly start feeling heavy and sad
