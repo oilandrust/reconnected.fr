@@ -1,9 +1,10 @@
 ---
-title: Thérapie Somatique En Ligne – Olivier Rouiller, Psychopraticien
+title: Thérapie Somatique En Ligne pour plus de sécurite dans le lien – Olivier Rouiller
 permalink: therapie-somatique-en-ligne
-description: "Thérapie somatique, théorie polyvagale, régulation du système nerveux, méthode Hakomi en visio. Séances de 50 min, tarif solidaire 50–80 €. Appel découverte gratuit."
+description: Thérapie somatique, théorie polyvagale, régulation du système nerveux, méthode Hakomi en visio. Séances de 50 min, tarif solidaire 50–80 €. Appel découverte gratuit.
 seo:
   schema: service
+  image: /content-assets/Assets/deco-ricardomoura.webp
 ---
 
 ::: hero
