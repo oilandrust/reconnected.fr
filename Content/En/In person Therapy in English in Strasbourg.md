@@ -2,10 +2,11 @@
 title: In-person therapy
 lang: en
 permalink: in-person-therapy-in-english-in-strasbourg
-description: "In-person therapy in English in Strasbourg with Olivier Rouiller. Hakomi-informed somatic sessions, online or in the practice, €50–80. Book a free 20-minute call."
+description: "In-person therapy in English in Strasbourg. Emotional support and relational issues. Hakomi-informed somatic therapy, online or in the practice, €50–80. Book a free 20-minute call."
 seo:
   title: "In-person Therapy in English in Strasbourg – Olivier Rouiller"
   schema: service
+  image: /content-assets/Assets/deco-ricardomoura.webp
 ---
 
 ::: hero
