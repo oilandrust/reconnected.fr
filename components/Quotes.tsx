@@ -7,6 +7,7 @@ import { useSite } from '../lib/site';
 import { Md } from './ui';
 
 const AUTO_MS = 6000;
+const SLIDE_MS = 550;
 
 const LABELS = {
   fr: { region: 'Témoignages', prev: 'Témoignage précédent', next: 'Témoignage suivant' },
@@ -20,20 +21,40 @@ export default function Quotes({ content }: MarkdownBlockProps) {
   const { items } = parseTestimonials(content);
   const count = items.length;
   const [index, setIndex] = useState(0);
+  const [leaving, setLeaving] = useState<number | null>(null);
+  const [dir, setDir] = useState<1 | -1>(1);
+  const [animated, setAnimated] = useState(false);
+  const indexRef = useRef(0);
   const pausedRef = useRef(false);
+  const timerRef = useRef<number | undefined>(undefined);
+
+  indexRef.current = index;
+
+  const go = (delta: 1 | -1) => {
+    if (count < 2) return;
+    const current = indexRef.current;
+    window.clearTimeout(timerRef.current);
+    setAnimated(true);
+    setDir(delta);
+    setLeaving(current);
+    setIndex((current + delta + count) % count);
+    timerRef.current = window.setTimeout(() => setLeaving(null), SLIDE_MS);
+  };
 
   useEffect(() => {
     if (count < 2) return;
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const id = window.setInterval(() => {
-      if (!pausedRef.current) setIndex((current) => (current + 1) % count);
+      if (!pausedRef.current) go(1);
     }, AUTO_MS);
-    return () => window.clearInterval(id);
+    return () => {
+      window.clearInterval(id);
+      window.clearTimeout(timerRef.current);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [count]);
 
   if (count === 0) return null;
-
-  const go = (delta: number) => setIndex((current) => (current + delta + count) % count);
 
   return (
     <section className="rc-block rc-quotes">
@@ -53,11 +74,16 @@ export default function Quotes({ content }: MarkdownBlockProps) {
           </button>
         ) : null}
 
-        <div className="rc-quotes__stage" aria-live="off">
+        <div
+          className="rc-quotes__stage"
+          aria-live="off"
+          data-dir={dir === 1 ? 'next' : 'prev'}
+          data-animated={animated ? '' : undefined}
+        >
           {items.map((entry, i) => (
             <figure
               key={entry.name}
-              className={`rc-quotes__item${i === index ? ' is-active' : ''}`}
+              className={`rc-quotes__item${i === index ? ' is-active' : ''}${i === leaving ? ' is-leaving' : ''}`}
               aria-hidden={i !== index}
             >
               <blockquote className="rc-quotes__text">

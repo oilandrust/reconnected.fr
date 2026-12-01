@@ -24,17 +24,18 @@ An approach inspired by the Hakomi method and the Polyvagal Theory.
 :::
 
 ::: quotes
-### Annelie
-> "Olivier really made me feel seen and listened to."
-
-### Pav
-> "He connected me to my deeper emotions."
 
 ### Gus
 > "A very nourishing space for deepening self-awareness."
 
+### Annelie
+> "Olivier really made me feel seen and listened to."
+
 ### Martin
 > "I feel much more grounded and especially mild, loving and compassionate towards myself."
+
+### Pav
+> "Olivier connected me to my deeper emotions."
 :::
 
 ![[deco-hero-mountain.webp]]

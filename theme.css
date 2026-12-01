@@ -1220,6 +1220,7 @@
 
 [data-template="reconnected"] .rc-quotes__stage {
   display: grid;
+  overflow: hidden;
 }
 
 [data-template="reconnected"] .rc-quotes__item {
@@ -1229,28 +1230,65 @@
   text-align: center;
   opacity: 0;
   visibility: hidden;
-  transform: translateY(0.4rem);
-  transition:
-    opacity 0.6s ease,
-    transform 0.6s ease,
-    visibility 0s linear 0.6s;
+  pointer-events: none;
 }
 
 [data-template="reconnected"] .rc-quotes__item.is-active {
   opacity: 1;
   visibility: visible;
-  transform: none;
-  transition:
-    opacity 0.6s ease,
-    transform 0.6s ease,
-    visibility 0s;
+  pointer-events: auto;
+}
+
+[data-template="reconnected"] .rc-quotes__item.is-leaving {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: none;
+}
+
+[data-template="reconnected"] .rc-quotes__stage[data-animated] .rc-quotes__item.is-active {
+  animation: rc-quote-in-next 0.55s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+[data-template="reconnected"] .rc-quotes__stage[data-animated] .rc-quotes__item.is-leaving {
+  animation: rc-quote-out-next 0.55s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+[data-template="reconnected"] .rc-quotes__stage[data-dir="prev"][data-animated] .rc-quotes__item.is-active {
+  animation-name: rc-quote-in-prev;
+}
+
+[data-template="reconnected"] .rc-quotes__stage[data-dir="prev"][data-animated] .rc-quotes__item.is-leaving {
+  animation-name: rc-quote-out-prev;
+}
+
+@keyframes rc-quote-in-next {
+  from { opacity: 1; transform: translateX(100%); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes rc-quote-out-next {
+  from { opacity: 1; transform: none; }
+  to { opacity: 1; transform: translateX(-100%); }
+}
+
+@keyframes rc-quote-in-prev {
+  from { opacity: 1; transform: translateX(-100%); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes rc-quote-out-prev {
+  from { opacity: 1; transform: none; }
+  to { opacity: 1; transform: translateX(100%); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  [data-template="reconnected"] .rc-quotes__item,
-  [data-template="reconnected"] .rc-quotes__item.is-active {
-    transition: none;
-    transform: none;
+  [data-template="reconnected"] .rc-quotes__stage[data-animated] .rc-quotes__item.is-active,
+  [data-template="reconnected"] .rc-quotes__stage[data-animated] .rc-quotes__item.is-leaving {
+    animation: none;
+  }
+
+  [data-template="reconnected"] .rc-quotes__item.is-leaving {
+    visibility: hidden;
   }
 }
 
