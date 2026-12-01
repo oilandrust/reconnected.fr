@@ -5,12 +5,14 @@ import { parseHero } from '../lib/parse';
 import { Actions, Figure, InlineText, Md } from './ui';
 
 /** Page opener. With an image: two columns (home, about); without: page header. */
-export default function Hero({ content }: MarkdownBlockProps) {
+export default function Hero({ content, main = false }: MarkdownBlockProps & { main?: boolean }) {
   const { eyebrow, title, subtitle, body, image, actions } = parseHero(content);
   const withImage = Boolean(image);
 
   return (
-    <section className={`rc-block rc-hero${withImage ? ' rc-hero--media' : ''}`}>
+    <section
+      className={`rc-block rc-hero${withImage ? ' rc-hero--media' : ''}${main ? ' rc-hero--main' : ''}`}
+    >
       <div className="rc-container rc-hero__inner">
         <div className="rc-hero__copy">
           {eyebrow ? <h1 className="rc-eyebrow">{eyebrow}</h1> : null}
@@ -41,4 +43,9 @@ export default function Hero({ content }: MarkdownBlockProps) {
       </div>
     </section>
   );
+}
+
+/** `::: hero-main` — the home page opener, with its own eyebrow and column styling. */
+export function HeroMain({ content }: MarkdownBlockProps) {
+  return <Hero content={content} main />;
 }

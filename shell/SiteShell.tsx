@@ -3,6 +3,7 @@
 import { useEffect, type ReactNode } from 'react';
 import type { ContentManifest } from '@lefolio/engine/content';
 import { SiteProvider, useSite, type SiteConfig } from '../lib/site';
+import DevTweaks from '../components/DevTweaks';
 import GoatCounter from '../components/GoatCounter';
 import Schema from '../components/Schema';
 import Header from './Header';
@@ -44,6 +45,7 @@ export default function SiteShell({
         </main>
         <Footer />
       </div>
+      {process.env.NODE_ENV === 'development' ? <DevTweaks /> : null}
     </SiteProvider>
   );
 }

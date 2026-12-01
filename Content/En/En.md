@@ -8,10 +8,10 @@ seo:
   image: /content-assets/Assets/deco-ricardomoura.webp
 ---
 
-::: hero
+::: hero-main
 Somatic and Attachment Therapy Online - Olivier Rouiller, Somatic Practitioner
 
-# Recalibrate your nervous system for more security in your life and relationships
+# Regulate your nervous system for more safety in your relationships
 
 I offer somatic therapy informed by the Hakomi method. It allows you to gently recalibrate your nervous system for a more secure attachment style.
 

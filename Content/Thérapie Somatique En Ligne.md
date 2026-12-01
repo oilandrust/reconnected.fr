@@ -7,7 +7,7 @@ seo:
   image: /content-assets/Assets/deco-ricardomoura.webp
 ---
 
-::: hero
+::: hero-main
 Thérapie somatique et de l'attachement en ligne - Olivier Rouiller, Psychopraticien
 # Recalibrez votre système nerveux pour plus de sécurité dans le lien et dans vos projets
 

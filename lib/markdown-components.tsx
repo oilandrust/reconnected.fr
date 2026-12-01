@@ -7,7 +7,7 @@ import Contact from '@/components/Contact';
 import Cta from '@/components/Cta';
 import Facts from '@/components/Facts';
 import Faq from '@/components/Faq';
-import Hero from '@/components/Hero';
+import Hero, { HeroMain } from '@/components/Hero';
 import Notice from '@/components/Notice';
 import Pricing from '@/components/Pricing';
 import Split from '@/components/Split';
@@ -17,6 +17,7 @@ import Timeline from '@/components/Timeline';
 
 export const markdownComponents = {
   hero: Hero,
+  'hero-main': HeroMain,
   checklist: Checklist,
   split: Split,
   facts: Facts,
