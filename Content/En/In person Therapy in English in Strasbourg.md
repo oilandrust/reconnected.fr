@@ -37,8 +37,7 @@ Are you looking for emotional support during a difficult period, or do you want 
 
 ::: split
 
-![[Content/Assets/olivier-rouiller-hero.webp]]
-![[Content/Assets/olivier-rouiller-thumbnail.webp]]
+![[olivier-rouiller.webp]]
 
 ## Hi there, glad you're here
 
@@ -59,7 +58,7 @@ My practice is informed by the Hakomi method and draws on Focusing, attachment-b
 
 [Read about the approach](/en/approach/)
 
-![[public/content-assets/Assets/deco-ricardomoura.webp]]
+![[public/content-assets/Assets/deco-lever-de-soleil.webp]]
 :::
 ::: testimonials
 
