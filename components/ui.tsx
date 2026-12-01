@@ -4,6 +4,7 @@ import Link from 'next/link';
 import type { MouseEvent, ReactNode } from 'react';
 import { MarkdownBody } from '@lefolio/engine/markdown';
 import { isCalComUrl, openCalBooking } from '../lib/calcom';
+import { goatClickForCta } from '../lib/goatcounter';
 import type { BlockImage, MdLink } from '../lib/parse';
 import { useSite } from '../lib/site';
 
@@ -26,14 +27,19 @@ export function SmartLink({
   className,
   children,
   onClick,
+  /** Override GoatCounter event name; omit to auto-tag booking/discovery CTAs. */
+  goatClick,
 }: {
   href: string;
   className?: string;
   children: ReactNode;
   onClick?: () => void;
+  goatClick?: string;
 }) {
   const site = useSite();
   const target = site.href(href);
+  const tracked = goatClick ?? goatClickForCta(href, site.pathname) ?? goatClickForCta(target, site.pathname);
+  const goatProps = tracked ? { 'data-goatcounter-click': tracked } : {};
   const handleClick = (event: MouseEvent<HTMLAnchorElement>) => {
     if (isCalComUrl(target)) {
       event.preventDefault();
@@ -49,6 +55,7 @@ export function SmartLink({
         href={target}
         className={className}
         onClick={handleClick}
+        {...goatProps}
         {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
         {...(isCalComUrl(target) ? { rel: 'noopener noreferrer' } : {})}
       >
@@ -57,7 +64,7 @@ export function SmartLink({
     );
   }
   return (
-    <Link href={target} className={className} onClick={onClick}>
+    <Link href={target} className={className} onClick={onClick} {...goatProps}>
       {children}
     </Link>
   );

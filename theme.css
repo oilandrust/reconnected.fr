@@ -636,7 +636,8 @@
 }
 
 [data-template="reconnected"] .rc-hero__body strong,
-[data-template="reconnected"] .rc-split .rc-md strong {
+[data-template="reconnected"] .rc-split .rc-md strong,
+[data-template="reconnected"] .rc-calendly .rc-md strong {
   font-weight: 500;
 }
 
@@ -1416,20 +1417,50 @@
   gap: 1rem;
 }
 
+[data-template="reconnected"] .rc-booking > li {
+  margin: 0;
+  height: 100%;
+}
+
 [data-template="reconnected"] .rc-booking__option {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 0.35rem;
+  height: 100%;
   margin: 0;
   padding: 1.35rem 1.25rem;
   background: var(--color-bg-elevated);
   border: 1px solid var(--color-border);
   border-top: 3px solid color-mix(in srgb, var(--color-border) 70%, var(--rc-accent));
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  transform: scale(1);
+  transition: transform 180ms ease, border-color 180ms ease;
 }
 
 [data-template="reconnected"] .rc-booking__option.is-featured {
   border-top-color: var(--rc-accent);
+}
+
+[data-template="reconnected"] .rc-booking__option:hover {
+  transform: scale(1.03);
+  border-color: color-mix(in srgb, var(--color-border) 40%, var(--rc-accent));
+}
+
+[data-template="reconnected"] .rc-booking__option:hover .rc-booking__title {
+  color: var(--rc-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-template="reconnected"] .rc-booking__option {
+    transition: border-color 180ms ease;
+  }
+
+  [data-template="reconnected"] .rc-booking__option:hover {
+    transform: none;
+  }
 }
 
 [data-template="reconnected"] .rc-booking__duration {
@@ -1451,10 +1482,7 @@
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.18em;
-}
-
-[data-template="reconnected"] .rc-booking__title:hover {
-  color: var(--rc-accent);
+  transition: color 180ms ease;
 }
 
 [data-template="reconnected"] .rc-booking__detail {
