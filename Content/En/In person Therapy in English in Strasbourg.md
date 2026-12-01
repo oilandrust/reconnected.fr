@@ -21,6 +21,20 @@ You are not alone, and I'm happy to support you with this.
 ![[deco-ricardomoura.webp]]
 :::
 
+::: quotes
+### Annelie
+> "Olivier really made me feel seen and listened to."
+> 
+### Gus
+> "A very nourishing space for deepening self-awareness."
+
+### Pav
+> "Olivier connected me to my deeper emotions."
+
+### Martin
+> "I feel much more grounded and especially mild, loving and compassionate towards myself."
+:::
+
 ::: split
 
 ![[Content/Assets/olivier-rouiller.webp]]

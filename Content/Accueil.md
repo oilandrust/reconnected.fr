@@ -19,6 +19,20 @@ Je propose une thérapie somatique et de l'attachement inspirée de la méthode 
 [Découvrir l'approche](/approche/)
 :::
 
+::: quotes
+### Annelie
+> « Olivier m'a vraiment fait me sentir vue et écoutée. »
+
+### Pav
+> « Il m'a mise en contact avec mes émotions profondes. »
+
+### Gus
+> « Un espace vraiment nourrissant pour approfondir la conscience de soi. »
+
+### Martin
+> « Je me sens beaucoup plus ancré, et surtout plus doux, aimant et compatissant envers moi-même. »
+:::
+
 ![[deco-hero-mountain.webp]]
 
 ::: split

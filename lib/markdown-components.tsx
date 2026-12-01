@@ -10,6 +10,7 @@ import Faq from '@/components/Faq';
 import Hero, { HeroMain } from '@/components/Hero';
 import Notice from '@/components/Notice';
 import Pricing from '@/components/Pricing';
+import Quotes from '@/components/Quotes';
 import Split from '@/components/Split';
 import Steps from '@/components/Steps';
 import Testimonials from '@/components/Testimonials';
@@ -27,6 +28,7 @@ export const markdownComponents = {
   timeline: Timeline,
   faq: Faq,
   testimonials: Testimonials,
+  quotes: Quotes,
   notice: Notice,
   cta: Cta,
   calendly: Calendly,

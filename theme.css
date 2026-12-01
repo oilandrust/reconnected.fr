@@ -1129,6 +1129,117 @@
 }
 
 /* ------------------------------------------------------------------ */
+/* Featured quotes                                                     */
+/* ------------------------------------------------------------------ */
+
+[data-template="reconnected"] .rc-quotes {
+  padding-block: calc(var(--rc-section) * 0.6);
+}
+
+[data-template="reconnected"] .rc-quotes__stage {
+  display: grid;
+}
+
+[data-template="reconnected"] .rc-quotes__item {
+  grid-area: 1 / 1;
+  align-self: center;
+  margin: 0;
+  text-align: center;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(0.4rem);
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease,
+    visibility 0s linear 0.6s;
+}
+
+[data-template="reconnected"] .rc-quotes__item.is-active {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease,
+    visibility 0s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-template="reconnected"] .rc-quotes__item,
+  [data-template="reconnected"] .rc-quotes__item.is-active {
+    transition: none;
+    transform: none;
+  }
+}
+
+[data-template="reconnected"] .rc-quotes__carousel {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(0.5rem, 2vw, 1.5rem);
+}
+
+[data-template="reconnected"] .rc-quotes__nav {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: color-mix(in srgb, var(--color-text-muted) 45%, transparent);
+  font-family: var(--font-heading);
+  font-size: 2.25rem;
+  font-weight: 300;
+  line-height: 1;
+  cursor: pointer;
+  transition: color 0.25s ease;
+}
+
+[data-template="reconnected"] .rc-quotes__nav:hover,
+[data-template="reconnected"] .rc-quotes__nav:focus-visible {
+  color: var(--rc-accent);
+}
+
+@media (max-width: 560px) {
+  [data-template="reconnected"] .rc-quotes__nav {
+    width: 1.75rem;
+    font-size: 1.75rem;
+  }
+}
+
+[data-template="reconnected"] .rc-quotes__text {
+  margin: 0 auto;
+  max-width: 36rem;
+  font-family: var(--font-heading);
+  font-size: clamp(1.3rem, 2.2vw, 1.65rem);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--color-primary);
+}
+
+[data-template="reconnected"] .rc-quotes__text > :first-child {
+  margin-top: 0;
+}
+
+[data-template="reconnected"] .rc-quotes__text > :last-child {
+  margin-bottom: 0;
+}
+
+[data-template="reconnected"] .rc-quotes__name {
+  margin-top: 0.85rem;
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  color: var(--rc-accent);
+}
+
+[data-template="reconnected"] .rc-quotes__name::before {
+  content: "— ";
+}
+
+/* ------------------------------------------------------------------ */
 /* Notice                                                              */
 /* ------------------------------------------------------------------ */
 

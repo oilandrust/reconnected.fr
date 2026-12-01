@@ -21,6 +21,20 @@ I offer somatic therapy informed by the Hakomi method. It allows you to gently r
 [Read about the approach](/en/approach/)
 :::
 
+::: quotes
+### Annelie
+> "Olivier really made me feel seen and listened to."
+
+### Pav
+> "He connected me to my deeper emotions."
+
+### Gus
+> "A very nourishing space for deepening self-awareness."
+
+### Martin
+> "I feel much more grounded and especially mild, loving and compassionate towards myself."
+:::
+
 ![[deco-hero-mountain.webp]]
 
 ::: split
