@@ -73,6 +73,7 @@ export default function Header() {
         >
           <span />
           <span />
+          <span />
         </button>
 
         <nav id={menuId} className="rc-nav" aria-label={lang === 'fr' ? 'Navigation principale' : 'Main'}>
