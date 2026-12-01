@@ -126,6 +126,8 @@ export interface HeroData {
   subtitle: string | null;
   body: string;
   image: BlockImage | null;
+  /** Optional closer crop for small screens (`![[…]]` after the main image). */
+  imageMobile: BlockImage | null;
   actions: MdLink[];
 }
 
@@ -136,6 +138,7 @@ export interface HeroData {
  * ## Subtitle (optional)
  * Paragraphs…
  * ![[image]] (optional)
+ * ![[image-mobile]] (optional — used under 860px)
  * [Primary action](…)
  * [Secondary action](…)
  * ```
@@ -152,9 +155,11 @@ export function parseHero(markdown: string): HeroData {
   const subtitle = firstHeading(rest, 2);
   rest = stripHeading(rest, subtitle);
 
-  const image = extractImage(rest);
+  const images = extractAllImages(rest).map(toBlockImage);
+  const image = images[0] ?? null;
+  const imageMobile = images[1] ?? null;
   const { actions, rest: body } = extractActions(stripImages(rest));
-  return { eyebrow, title, subtitle, body, image, actions };
+  return { eyebrow, title, subtitle, body, image, imageMobile, actions };
 }
 
 /* ------------------------------------------------------------------ */

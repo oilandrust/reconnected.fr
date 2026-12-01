@@ -96,22 +96,38 @@ export function Figure({
   image,
   className,
   priority = false,
+  /** Optional closer crop for small screens (e.g. hero thumbnail). */
+  mobileSrc,
+  mobileMaxWidth = 860,
 }: {
   image: BlockImage;
   className?: string;
   priority?: boolean;
+  mobileSrc?: string;
+  mobileMaxWidth?: number;
 }) {
   const site = useSite();
+  const img = (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src={image.src}
+      alt={site.alt(image)}
+      loading={priority ? 'eager' : 'lazy'}
+      decoding="async"
+      {...(priority ? { fetchPriority: 'high' as const } : {})}
+    />
+  );
+
   return (
     <figure className={className ? `rc-figure ${className}` : 'rc-figure'}>
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={image.src}
-        alt={site.alt(image)}
-        loading={priority ? 'eager' : 'lazy'}
-        decoding="async"
-        {...(priority ? { fetchPriority: 'high' as const } : {})}
-      />
+      {mobileSrc ? (
+        <picture>
+          <source media={`(max-width: ${mobileMaxWidth}px)`} srcSet={mobileSrc} />
+          {img}
+        </picture>
+      ) : (
+        img
+      )}
     </figure>
   );
 }

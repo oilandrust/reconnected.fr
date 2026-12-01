@@ -11,7 +11,7 @@ function keepNewlines(markdown: string): string {
 
 /** Page opener. With an image: two columns (home, about); without: page header. */
 export default function Hero({ content, main = false }: MarkdownBlockProps & { main?: boolean }) {
-  const { eyebrow, title, subtitle, body, image, actions } = parseHero(content);
+  const { eyebrow, title, subtitle, body, image, imageMobile, actions } = parseHero(content);
   const withImage = Boolean(image);
 
   return (
@@ -44,7 +44,12 @@ export default function Hero({ content, main = false }: MarkdownBlockProps & { m
         </div>
         {image ? (
           <div className="rc-hero__media">
-            <Figure image={image} className="rc-figure--square" priority />
+            <Figure
+              image={image}
+              className="rc-figure--square"
+              priority
+              mobileSrc={imageMobile?.src}
+            />
           </div>
         ) : null}
       </div>

@@ -37,7 +37,8 @@ You are not alone, and I'm happy to support you with this.
 
 ::: split
 
-![[Content/Assets/olivier-rouiller.webp]]
+![[Content/Assets/olivier-rouiller-hero.webp]]
+![[Content/Assets/olivier-rouiller-thumbnail.webp]]
 
 ## Hi there, glad you're here
 

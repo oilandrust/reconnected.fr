@@ -13,7 +13,8 @@ Thérapie somatique et de l'attachement en ligne - Olivier Rouiller, Psychoprati
 
 Je propose une thérapie somatique et de l'attachement inspirée de la méthode Hakomi et de la théorie polyvagale qui permet de réguler votre système nerveux en douceur.
 
-![[olivier-rouiller.webp]]
+![[olivier-rouiller-hero.webp]]
+![[olivier-rouiller-thumbnail.webp]]
 
 [Réserver un appel de 20 min gratuit](#booking)
 [Découvrir l'approche](/approche/)

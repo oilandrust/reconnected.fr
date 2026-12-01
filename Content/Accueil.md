@@ -15,23 +15,26 @@ Olivier Rouiller - Psychopraticien
 Une approche inspirée de la méthode Hakomi et de la théorie polyvagale.
 
 ![[olivier-rouiller.webp]]
+![[olivier-rouiller-thumbnail.webp]]
 
 [Réserver un appel gratuit](#booking)
 [Découvrir l'approche](/approche/)
 :::
 
 ::: quotes
-### Annelie
-> « Olivier m'a vraiment fait me sentir vue et écoutée. »
-
-### Pav
-> « Il m'a mise en contact avec mes émotions profondes. »
 
 ### Gus
 > « Un espace vraiment nourrissant pour approfondir la conscience de soi. »
+> 
+### Annelie
+> « Olivier m'a vraiment fait me sentir vue et écoutée. »
 
 ### Martin
 > « Je me sens beaucoup plus ancré, et surtout plus doux, aimant et compatissant envers moi-même. »
+
+### Pav
+> « Olivier m'a mise en contact avec mes émotions profondes. »
+
 :::
 
 ![[deco-hero-mountain.webp]]

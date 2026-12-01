@@ -41,7 +41,7 @@ Write `::: name` … `:::` in a page. Inside a block, `## Heading` is the sectio
 
 | Block          | Content                                                                                                                      |
 | -------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| `hero`         | Optional eyebrow line, `# H1`, optional `## subtitle`, text, optional image, buttons.                                        |
+| `hero`         | Optional eyebrow line, `# H1`, optional `## subtitle`, text, optional image (+ optional second image for mobile), buttons.   |
 | `split`        | Text beside an image. Put the image before the heading to place it on the left.                                              |
 | `checklist`    | Title, intro, `- item` list (leaf cards).                                                                                    |
 | `facts`        | `- **Label** · value` list. An optional `map: address` line adds a Google Maps embed on the right.                           |
