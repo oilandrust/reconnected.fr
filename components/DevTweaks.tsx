@@ -90,7 +90,7 @@ const GROUPS: { title: string; controls: Control[] }[] = [
     title: 'Colors',
     controls: [
       { kind: 'color', name: '--color-text', label: 'Text', initial: '#141414' },
-      { kind: 'color', name: '--color-text-muted', label: 'Muted text', initial: '#5e5e5e' },
+      { kind: 'color', name: '--color-text-muted', label: 'Muted text', initial: '#1c1c1c' },
       { kind: 'color', name: '--color-primary', label: 'Headings / buttons', initial: '#141414' },
       { kind: 'color', name: '--rc-accent', label: 'Accent', initial: '#9a7b4f' },
       { kind: 'color', name: '--rc-accent-text', label: 'Eyebrow text (other pages)', initial: '#9a7b4f' },

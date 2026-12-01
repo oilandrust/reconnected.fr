@@ -8,14 +8,14 @@ seo:
 ---
 
 ::: hero-main
-Thérapie somatique et de l'attachement à Strasbourg - Olivier Rouiller, psychopraticien
+Thérapie somatique et de l'attachement à Strasbourg
 # Régulez votre système nerveux pour plus de sécurité dans le lien
 
 Je propose une thérapie somatique et de l'attachement inspirée de la méthode Hakomi et de la théorie polyvagale qui permet de réguler votre système nerveux en douceur.
 
 ![[olivier-rouiller.webp]]
 
-[Prendre un rendez-vous / appel gratuit](#booking)
+[Réserver un appel gratuit](#booking)
 [Découvrir l'approche](/approche/)
 :::
 
@@ -92,14 +92,14 @@ Ma pratique est inspirée de la méthode Hakomi et nourrie par le Focusing, les 
 ### Martin
 > « Je travaille avec Olivier de façon intermittente depuis environ deux ans. Une séance avec lui me calme vraiment pendant deux ou trois jours. **Je me sens beaucoup plus ancré, et surtout plus doux, aimant et compatissant envers moi-même**. Mais ce n’est que l’effet immédiat. Les séances hebdomadaires ont enrichi mon sens de soi, ma capacité à entrer en relation avec moi-même, ma sensibilité et la profondeur de mes émotions. Je suis profondément reconnaissant de ce passage d’une réponse traumatique vers un sentiment de sécurité dans mon propre corps. »
 
-### Pav
-> « Merci beaucoup pour la séance d'introduction à Hakomi d'hier. J'ai été agréablement surprise par la rapidité avec laquelle **tu m'as mise en contact avec mes émotions profondes**. J'ai aussi apprécié ta présence calme et tes questions pertinentes. Je recommande sans hésiter la thérapie Hakomi, et toi comme praticien. »
-
 ### Gus
 > « Sur une période d’environ deux ans, j’ai suivi une douzaine de séances de thérapie somatique en ligne avec Olivier - **un espace vraiment nourrissant pour approfondir la conscience de soi**, explorer les dynamiques relationnelles et travailler certaines expériences traumatiques précoces. J’apprécie sa capacité à ouvrir une co-exploration autour de l’embodiment et de l’affect, et je me suis toujours senti accompagné par quelqu’un d’accordé, bienveillant et proactif pendant nos séances. »
 
 ### Annelie
 > « Olivier sait très bien créer la confiance et le lien ; **je me suis vraiment sentie vue et écoutée**. Avec des moyens subtils, des émotions se sont éveillées dans mon corps, et il a su tenir l'espace et me laisser explorer ce qui venait. »
+
+### Pav
+> « Merci beaucoup pour la séance d'introduction à Hakomi d'hier. J'ai été agréablement surprise par la rapidité avec laquelle **tu m'as mise en contact avec mes émotions profondes**. J'ai aussi apprécié ta présence calme et tes questions pertinentes. Je recommande sans hésiter la thérapie Hakomi, et toi comme praticien. »
 :::
 
 ::: split
