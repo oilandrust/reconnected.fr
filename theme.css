@@ -635,6 +635,11 @@
   max-width: var(--rc-hero-text-width);
 }
 
+[data-template="reconnected"] .rc-hero__body strong,
+[data-template="reconnected"] .rc-split .rc-md strong {
+  font-weight: 500;
+}
+
 [data-template="reconnected"] .rc-hero__media {
   position: relative;
   justify-self: center;
@@ -646,48 +651,58 @@
     padding-top: 1.75rem;
   }
 
-  /* Lift intro / body / actions out so the photo can sit beside the paragraph. */
-  [data-template="reconnected"] .rc-hero--media .rc-hero__copy {
+  /* Regular hero: text + button, then the image below. */
+  [data-template="reconnected"] .rc-hero--media:not(.rc-hero--main) .rc-hero__inner {
+    grid-template-columns: 1fr;
+  }
+
+  [data-template="reconnected"] .rc-hero--media:not(.rc-hero--main) .rc-hero__media {
+    width: min(70%, 18rem);
+    order: 1;
+  }
+
+  /* Main hero: photo beside the paragraph, button underneath. */
+  [data-template="reconnected"] .rc-hero--main.rc-hero--media .rc-hero__copy {
     display: contents;
   }
 
-  [data-template="reconnected"] .rc-hero--media .rc-hero__inner {
+  [data-template="reconnected"] .rc-hero--main.rc-hero--media .rc-hero__inner {
     grid-template-columns: 5.75rem minmax(0, 1fr);
     grid-template-areas:
       "intro intro"
       "media body"
       "actions actions";
     column-gap: 1rem;
-    row-gap: 0rem;
+    row-gap: 0;
     align-items: center;
   }
 
-  [data-template="reconnected"] .rc-hero--media .rc-hero__intro {
+  [data-template="reconnected"] .rc-hero--main.rc-hero--media .rc-hero__intro {
     grid-area: intro;
   }
 
-  [data-template="reconnected"] .rc-hero--media .rc-hero__media {
+  [data-template="reconnected"] .rc-hero--main.rc-hero--media .rc-hero__media {
     grid-area: media;
     width: 5.75rem;
     justify-self: start;
     align-self: start;
   }
 
-  [data-template="reconnected"] .rc-hero--media .rc-hero__body {
+  [data-template="reconnected"] .rc-hero--main.rc-hero--media .rc-hero__body {
     grid-area: body;
     max-width: none;
     align-self: center;
   }
 
-  [data-template="reconnected"] .rc-hero--media .rc-hero__body > :first-child {
+  [data-template="reconnected"] .rc-hero--main.rc-hero--media .rc-hero__body > :first-child {
     margin-top: 0;
   }
 
-  [data-template="reconnected"] .rc-hero--media .rc-hero__body > :last-child {
+  [data-template="reconnected"] .rc-hero--main.rc-hero--media .rc-hero__body > :last-child {
     margin-bottom: 0;
   }
 
-  [data-template="reconnected"] .rc-hero--media .rc-actions {
+  [data-template="reconnected"] .rc-hero--main.rc-hero--media .rc-actions {
     grid-area: actions;
     margin-top: 1.25rem;
     justify-content: center;

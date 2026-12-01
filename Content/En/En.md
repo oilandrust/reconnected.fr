@@ -13,8 +13,8 @@ Somatic and Attachment Therapy
 
 # Regulate your nervous system for more safety in your relationships
 
-Olivier Rouiller - Somatic Practitioner
-I offer somatic therapy informed by the Hakomi method. It allows you to gently recalibrate your nervous system for a more secure attachment style.
+**Olivier Rouiller** - Somatic Practitioner
+An approach inspired by the Hakomi method and the Polyvagal Theory.
 
 ![[olivier-rouiller-hero.webp]]
 ![[olivier-rouiller-thumbnail.webp]]

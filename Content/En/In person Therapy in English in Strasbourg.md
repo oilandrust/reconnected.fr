@@ -14,7 +14,7 @@ seo:
 
 Are you looking for emotional support during a difficult period, or do you want to explore patterns that show up in your life and relationships?
 
-You are not alone, and I'm happy to support you with this.
+**You are not alone**, and I'm happy to support you with this.
 
 [Book a session / free call](#booking)
 [Learn more about me](/en/about/)
@@ -42,13 +42,24 @@ You are not alone, and I'm happy to support you with this.
 
 ## Hi there, glad you're here
 
-My name is Olivier. I lived abroad for 15 years, and I offer therapy in English in person in Strasbourg. My work is informed by the Hakomi method, a mindfulness-based therapy method that focuses on the connection between the mind and body. I often work with people wanting to explore relational patterns, but the method is suitable for a wide range of situations and challenges.
+I am Olivier and I offer therapy in English in Strasbourg. My work is informed by the Hakomi method, a **mindfulness-based** method that focuses on the **mind-body connection**. It allows to explore relational patterns, and the method is suitable for a wide range of situations and challenges.
 
-I have hundreds of hours of training in Somatic Therapy in English with the Hakomi Institute of California and a Bachelor's degree in Psychology from the University of Strasbourg.
+I have **hundreds of hours of training** in Somatic Therapy in English with the Hakomi Institute of California and a **Bachelor's degree in Psychology** from the University of Strasbourg.
 
-I have experience working in English and with international people. My method is experiential, inspired by psychodynamic approaches, attachment theory, polyvagal theory, and trauma-informed therapies.
+I lived abroad for 15 years and I have experience working in English and with international people. My method is experiential, inspired by psychodynamic approaches, attachment theory, polyvagal theory, and trauma-informed therapies.
 
 [Learn more about how I work](/en/approach/)
+:::
+::: split
+## How I work
+
+In our session, we bring mindfulness to your relational patterns that you are curious about. We study how those patterns show up in your body, your emotions, thoughts, and movements. With this curiosity, we go deeper and study how those habits are linked to past hurts and memories. We can then provide a new experience that will help you show up differently in your life.
+
+My practice is informed by the Hakomi method and draws on Focusing, attachment-based, and trauma-informed approaches.
+
+[Read about the approach](/en/approach/)
+
+![[public/content-assets/Assets/deco-ricardomoura.webp]]
 :::
 ::: testimonials
 
