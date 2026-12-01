@@ -73,6 +73,7 @@ const GROUPS: { title: string; controls: Control[] }[] = [
     title: 'Layout',
     controls: [
       { kind: 'size', name: '--rc-max', label: 'Page width', unit: 'rem', min: 56, max: 100, step: 1, initial: 72 },
+      { kind: 'size', name: '--rc-narrow', label: 'Narrow width', unit: 'rem', min: 30, max: 72, step: 0.5, initial: 55 },
       { kind: 'size', name: '--rc-hero-copy-width', label: 'Hero text width (no image)', unit: 'rem', min: 30, max: 72, step: 0.5, initial: 50 },
       { kind: 'size', name: '--rc-hero-text-width', label: 'Hero subtitle & paragraph width', unit: 'rem', min: 24, max: 72, step: 0.5, initial: 40 },
       { kind: 'size', name: '--rc-hero-copy-ratio', label: 'Hero text column share (other pages)', unit: 'fr', min: 0.6, max: 2.5, step: 0.05, initial: 1.15 },

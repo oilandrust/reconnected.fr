@@ -12,8 +12,8 @@
   --color-primary-hover: #000000;
   --color-on-primary: #ffffff;
 
-  --rc-accent: #9a7b4f;
-  --rc-accent-text: #9a7b4f;
+  --rc-accent: #603f10;
+  --rc-accent-text: #603f10;
   --rc-soft: #ffffff;
   --rc-deep: #141414;
   --rc-deep-text: #f7f7f5;
@@ -24,7 +24,7 @@
   --text-base: 1.0625rem;
   --leading-body: 1.7;
   --rc-max: 72rem;
-  --rc-narrow: 46rem;
+  --rc-narrow: 55rem;
   --rc-gutter: clamp(1.25rem, 4vw, 2.5rem);
   --rc-section: clamp(3.5rem, 8vw, 6.5rem);
   --rc-radius: 0;
@@ -1077,134 +1077,54 @@
   margin-bottom: 1rem;
 }
 
-[data-template="reconnected"] .rc-testimonials__carousel {
+[data-template="reconnected"] .rc-testimonials__grid {
+  list-style: none;
+  margin: 2.5rem 0 0;
+  padding: 0;
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
-  align-items: center;
-  gap: 1rem 1.25rem;
-  margin-top: 2.5rem;
-}
-
-[data-template="reconnected"] .rc-testimonials__stage {
-  position: relative;
-  min-height: 11rem;
-}
-
-[data-template="reconnected"] .rc-testimonials__measure {
-  position: absolute;
-  inset: 0;
-  visibility: hidden;
-  pointer-events: none;
-  overflow: hidden;
-}
-
-[data-template="reconnected"] .rc-testimonials__measure-item {
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 0;
-}
-
-[data-template="reconnected"] .rc-testimonials__slide {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-[data-template="reconnected"] .rc-testimonials__slide.is-in {
-  animation: rc-testimonial-in 0.32s ease both;
-}
-
-[data-template="reconnected"] .rc-testimonials__slide.is-out {
-  animation: rc-testimonial-out 0.32s ease both;
-}
-
-@keyframes rc-testimonial-in {
-  from {
-    opacity: 0;
-    transform: translateY(0.4rem);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
-}
-
-@keyframes rc-testimonial-out {
-  from {
-    opacity: 1;
-    transform: none;
-  }
-  to {
-    opacity: 0;
-    transform: translateY(-0.35rem);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  [data-template="reconnected"] .rc-testimonials__slide.is-in,
-  [data-template="reconnected"] .rc-testimonials__slide.is-out {
-    animation: none;
-  }
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.75rem, 3vw, 2.5rem) clamp(1.5rem, 3vw, 2.25rem);
 }
 
 [data-template="reconnected"] .rc-quote {
   margin: 0;
-  width: 100%;
-  text-align: center;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--color-border);
 }
 
 [data-template="reconnected"] .rc-quote__text {
   font-family: var(--font-heading);
-  font-size: 1.2rem;
+  font-size: clamp(1.05rem, 1.4vw, 1.2rem);
   font-weight: 400;
-  line-height: 1.5;
+  line-height: 1.55;
+  margin: 0;
+}
+
+[data-template="reconnected"] .rc-quote__text > :first-child {
+  margin-top: 0;
+}
+
+[data-template="reconnected"] .rc-quote__text > :last-child {
+  margin-bottom: 0;
 }
 
 [data-template="reconnected"] .rc-quote__name {
-  margin-top: 1.25rem;
+  margin-top: auto;
+  padding-top: 1.25rem;
   font-family: var(--font-sans);
-  font-size: 0.8rem;
+  font-size: 1.2rem;
   font-weight: 400;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  text-transform: none;
   color: var(--rc-accent);
 }
 
-[data-template="reconnected"] .rc-testimonials__nav {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  align-self: center;
-  width: 2.5rem;
-  height: 2.5rem;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  color: var(--color-primary);
-  font-family: var(--font-heading);
-  font-size: 1.75rem;
-  line-height: 1;
-  cursor: pointer;
-}
-
-[data-template="reconnected"] .rc-testimonials__nav:hover {
-  color: var(--rc-accent);
-}
-
-@media (max-width: 560px) {
-  [data-template="reconnected"] .rc-testimonials__carousel {
-    gap: 0.75rem;
-  }
-
-  [data-template="reconnected"] .rc-testimonials__nav {
-    width: 2.15rem;
-    height: 2.15rem;
-    font-size: 1.5rem;
+@media (max-width: 720px) {
+  [data-template="reconnected"] .rc-testimonials__grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
   }
 }
 

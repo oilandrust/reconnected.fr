@@ -76,16 +76,16 @@ Ma pratique est inspirée de la méthode Hakomi et nourrie par le Focusing, les 
 ## Ce que disent les personnes accompagnées
 
 ### Martin
-> « Si vous cherchez une expérience thérapeutique qui va au-delà de la thérapie par la parole, avec une approche globale qui touche en profondeur le système nerveux, je vous recommande vivement de travailler avec Olivier. Sa capacité à accompagner une transformation profonde et à vous guider vers plus de liberté est vraiment remarquable. »
+> « Je travaille avec Olivier de façon intermittente depuis environ deux ans. Une séance avec lui me calme vraiment pendant deux ou trois jours. **Je me sens beaucoup plus ancré, et surtout plus doux, aimant et compatissant envers moi-même**. Mais ce n’est que l’effet immédiat. Les séances hebdomadaires ont enrichi mon sens de soi, ma capacité à entrer en relation avec moi-même, ma sensibilité et la profondeur de mes émotions. Je suis profondément reconnaissant de ce passage d’une réponse traumatique vers un sentiment de sécurité dans mon propre corps. »
 
 ### Pav
-> « Merci beaucoup pour la séance d'introduction à Hakomi d'hier. J'ai été agréablement surprise par la rapidité avec laquelle tu m'as mise en contact avec mes émotions profondes. J'ai aussi apprécié ta présence calme et tes questions pertinentes. Je recommande sans hésiter la thérapie Hakomi, et toi comme praticien. »
+> « Merci beaucoup pour la séance d'introduction à Hakomi d'hier. J'ai été agréablement surprise par la rapidité avec laquelle **tu m'as mise en contact avec mes émotions profondes**. J'ai aussi apprécié ta présence calme et tes questions pertinentes. Je recommande sans hésiter la thérapie Hakomi, et toi comme praticien. »
 
 ### Gus
-> « Les séances régulières avec Olivier sont pour moi un espace puissant et riche de sens pour l'exploration, l'embodiment et l'intégration. Récemment, notre travail m'a permis d'accéder à des parts de moi moins connues et de les intégrer à ma conscience. J'apprécie beaucoup l'accordage, la curiosité et la présence régulée qu'Olivier apporte en séance. Le travail est ancré en pleine conscience somatique, avec une grande attention aux nuances intersubjectives. Je recommande vivement Olivier ! »
+> « Sur une période d’environ deux ans, j’ai suivi une douzaine de séances de thérapie somatique en ligne avec Olivier - **un espace vraiment nourrissant pour approfondir la conscience de soi**, explorer les dynamiques relationnelles et travailler certaines expériences traumatiques précoces. J’apprécie sa capacité à ouvrir une co-exploration autour de l’embodiment et de l’affect, et je me suis toujours senti accompagné par quelqu’un d’accordé, bienveillant et proactif pendant nos séances. »
 
 ### Annelie
-> « Olivier sait très bien créer la confiance et le lien ; je me suis vraiment senti·e vu·e et écouté·e. Avec des moyens subtils, des émotions se sont éveillées dans mon corps, et il a su tenir l'espace et me laisser explorer ce qui venait. »
+> « Olivier sait très bien créer la confiance et le lien ; **je me suis vraiment sentie vue et écoutée**. Avec des moyens subtils, des émotions se sont éveillées dans mon corps, et il a su tenir l'espace et me laisser explorer ce qui venait. »
 :::
 
 ::: split
