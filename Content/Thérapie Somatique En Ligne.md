@@ -14,7 +14,7 @@ Thérapie somatique et de l'attachement en ligne
 **Olivier Rouiller** - Psychopraticien
 Une approche inspirée de la méthode Hakomi et de la théorie polyvagale.
 
-![[olivier-rouiller-hero.webp]]
+![[olivier-rouiller.webp]]
 ![[olivier-rouiller-thumbnail.webp]]
 
 [Réserver un appel de 20 min gratuit](#booking)
