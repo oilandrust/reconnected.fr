@@ -651,6 +651,11 @@
     padding-top: 1.75rem;
   }
 
+  /* Let the headline wrap naturally — balance can leave a short last line. */
+  [data-template="reconnected"] .rc-hero .rc-h1 {
+    text-wrap: pretty;
+  }
+
   /* Regular hero: text + button, then the image below. */
   [data-template="reconnected"] .rc-hero--media:not(.rc-hero--main) .rc-hero__inner {
     grid-template-columns: 1fr;
