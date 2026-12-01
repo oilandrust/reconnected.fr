@@ -16,7 +16,7 @@ Somatic and Attachment Therapy
 **Olivier Rouiller** - Somatic Practitioner
 An approach inspired by the Hakomi method and the Polyvagal Theory.
 
-![[olivier-rouiller-hero.webp]]
+![[olivier-rouiller.webp]]
 ![[olivier-rouiller-thumbnail.webp]]
 
 [Book a session / free call](#booking)
