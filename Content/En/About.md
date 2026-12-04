@@ -6,24 +6,20 @@ seo:
 ---
 
 ::: hero
-# About Olivier Rouiller
+# About Olivier Rouiller, Somatic Practitioner
 
-For about ten years, mindfulness, embodiment, and personal transformation have been at the center of my life. The thread running through my path is a very personal question: what gets in the way of real, authentic relationships? It led me to study attachment, complex trauma, and shame, and to train in body-centered approaches.
+Hi! I am from France, and I offer Somatic Therapy online and in Strasbourg.
 
-![[olivier-rouiller-portrait.webp]]
+I have completed **hundreds of hours of Somatic Therapy training** with the Hakomi Institute of California, including supervised practice. I also have a **Bachelor's in Psychology** from the University of Strasbourg. I have been offering this work for two years, and I am currently also serving as an assistant in the training of the Hakomi Institute.
+
+Before doing this work, I worked as a Software Engineer, and a passion for mindfulness and transformation brought me to study attachment and somatic work. I engaged in this exploration about a decade ago, and I am on my own path of finding ever deeper safety and unraveling from trauma.
+
+When working with people, I place a strong emphasis on **attunement, mindful presence, and attention to the present moment**. My commitment is to offer you deep and compassionate listening so you can, in turn, become more aware of your patterns and allow vulnerable parts to surface and be held. I believe that this way of working can ease some of the tensions that lead us to disconnect from ourselves and others.
+
+![[Content/Assets/olivier-rouiller.webp]]
+
 :::
 
-::: split
-![[olivier-rouiller-strasbourg.webp]]
-
-## A path across countries
-
-I was born in France and lived for fifteen years elsewhere in Europe, mainly in Germany and Sweden. That gave me a multicultural lens: I've seen how much culture shapes our behavior, our relational patterns and our wounds. I bring this sensitivity to expats and people who live between languages and countries.
-
-For ten years I worked as a software engineer in the video game industry. I now live in Strasbourg, France, where I study psychology at the University of Strasbourg with the aim of becoming a psychologist. Alongside my studies, I work as a somatic practitioner.
-
-Outside sessions, I love movement, dance, and somatic and relational practices.
-:::
 
 ::: timeline
 ## Training
@@ -44,14 +40,6 @@ Outside sessions, I love movement, dance, and somatic and relational practices.
 - **2025**: Embodied Intimacy, addressing sexuality in Hakomi therapy (Maci Daye)
 - **2025**: Authentic Relating Level 1 & 2 (ART International)
 - **2023**: Shame and Self-Loathing in the Treatment of Trauma (Janina Fisher, PhD)
-:::
-
-::: cards
-## Professional framework
-
-- **Hakomi**: I am in Hakomi training and my work is Hakomi-informed.
-- **Supervision**: I am in regular supervision with a senior Hakomi trainer and licensed therapist.
-- **Title**: in France I practise as a *psychopraticien* (somatic practitioner). I am not a medical doctor or a licensed psychologist.
 :::
 
 ::: cta

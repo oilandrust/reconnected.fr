@@ -65,14 +65,11 @@ My practice is informed by the Hakomi method and draws on Focusing, attachment-b
 ## What people say about working with me
 
 ### Martin
-> "I have been working with Olivier on and off for about two years. Having a session with him really calms me down for about 2-3 days. **I feel much more grounded and especially mild, loving and compassionate towards myself**. But this is just the immediate effect. Having weekly sessions has improved my sense of self, my ability to relate to myself, my sensitivity and depth of emotions. I am deeply thankful for the shift from trauma-response towards becoming safe within my own body."
-
+> "I have been working with Olivier on and off for about two years. Having a session with him really calms me down for about 2-3 days. I feel much more grounded and especially mild, loving and compassionate towards myself. But this is just the immediate effect. **Having weekly sessions has improved my sense of self, my ability to relate to myself, my sensitivity and depth of emotions.** I am deeply thankful for the shift from trauma-response towards becoming safe within my own body."
+### Gus
+> "Over a period of about two years I've had around a dozen of online somatic therapy sessions with Olivier - which has been a very nourishing space for deepening self-awareness, **exploring relational dynamics and processing some early traumatic experiences.** I appreciate Olivier's ability to initiate co-exploration around embodiment and affect, and I always felt I was with someone attuned, caring and proactive during our sessions!"
 ### Pav
 > "Thank you so much for the introductory session of Hakomi therapy yesterday. I was pleasantly surprised at the speed with which **you connected me to my deeper emotions**. I also valued your calm presence and insightful questions. I have no hesitation in recommending Hakomi therapy and you as a practitioner."
-
-### Gus
-> "Over a period of about two years I've had around a dozen of online somatic therapy sessions with Olivier - which has been **a very nourishing space for deepening self-awareness**, exploring relational dynamics and processing some early traumatic experiences. I appreciate Olivier's ability to initiate co-exploration around embodiment and affect, and I always felt I was with someone attuned, caring and proactive during our sessions!"
-
 ### Annelie
 > "Olivier is very good at building trust and connection, and **he really made me feel seen and listened to**. With subtle means, emotions awoke in my body, and he was good at holding space and letting me explore whatever came up."
 

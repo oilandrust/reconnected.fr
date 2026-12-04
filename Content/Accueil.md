@@ -94,10 +94,10 @@ Ma pratique est inspirée de la méthode Hakomi et nourrie par le Focusing, les 
 ## Ce que disent les personnes accompagnées
 
 ### Martin
-> « Je travaille avec Olivier de façon intermittente depuis environ deux ans. Une séance avec lui me calme vraiment pendant deux ou trois jours. **Je me sens beaucoup plus ancré, et surtout plus doux, aimant et compatissant envers moi-même**. Mais ce n’est que l’effet immédiat. Les séances hebdomadaires ont enrichi mon sens de soi, ma capacité à entrer en relation avec moi-même, ma sensibilité et la profondeur de mes émotions. Je suis profondément reconnaissant de ce passage d’une réponse traumatique vers un sentiment de sécurité dans mon propre corps. »
+> « Je travaille avec Olivier de façon intermittente depuis environ deux ans. Une séance avec lui me calme vraiment pendant deux ou trois jours. Je me sens beaucoup plus ancré, et surtout plus doux, aimant et compatissant envers moi-même. Mais ce n’est que l’effet immédiat. **Les séances hebdomadaires ont enrichi mon sens de soi, ma capacité à entrer en relation avec moi-même, ma sensibilité et la profondeur de mes émotions.** Je suis profondément reconnaissant de ce passage d’une réponse traumatique vers un sentiment de sécurité dans mon propre corps. »
 
 ### Gus
-> « Sur une période d’environ deux ans, j’ai suivi une douzaine de séances de thérapie somatique en ligne avec Olivier - **un espace vraiment nourrissant pour approfondir la conscience de soi**, explorer les dynamiques relationnelles et travailler certaines expériences traumatiques précoces. J’apprécie sa capacité à ouvrir une co-exploration autour de l’embodiment et de l’affect, et je me suis toujours senti accompagné par quelqu’un d’accordé, bienveillant et proactif pendant nos séances. »
+> « Sur une période d’environ deux ans, j’ai suivi une douzaine de séances de thérapie somatique en ligne avec Olivier - un espace vraiment nourrissant pour approfondir la conscience de soi, **explorer les dynamiques relationnelles et travailler certaines expériences traumatiques précoces.** J’apprécie sa capacité à ouvrir une co-exploration autour de l’embodiment et de l’affect, et je me suis toujours senti accompagné par quelqu’un d’accordé, bienveillant et proactif pendant nos séances. »
 
 ### Annelie
 > « Olivier sait très bien créer la confiance et le lien ; **je me suis vraiment sentie vue et écoutée**. Avec des moyens subtils, des émotions se sont éveillées dans mon corps, et il a su tenir l'espace et me laisser explorer ce qui venait. »
