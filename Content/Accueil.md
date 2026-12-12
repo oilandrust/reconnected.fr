@@ -37,8 +37,6 @@ Une approche inspirée de la méthode Hakomi et de la théorie polyvagale.
 
 :::
 
-![[deco-hero-mountain.webp]]
-
 ::: split
 ## Vous vous reconnaissez peut-être…
 

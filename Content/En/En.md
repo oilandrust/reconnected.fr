@@ -38,8 +38,6 @@ An approach inspired by the Hakomi method and the Polyvagal Theory.
 > "Olivier connected me to my deeper emotions."
 :::
 
-![[deco-hero-mountain.webp]]
-
 ::: split
 ## You might recognize yourself here
 
