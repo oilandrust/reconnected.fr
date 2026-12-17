@@ -78,7 +78,7 @@ export default function Calendly({ content }: MarkdownBlockProps) {
           <div className="rc-calendly__layout">
             {main}
             <div className="rc-calendly__media">
-              <Figure image={image} className="rc-figure--portrait" />
+              <Figure image={image} className="rc-figure--square" />
             </div>
           </div>
         ) : (

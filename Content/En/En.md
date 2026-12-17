@@ -104,7 +104,7 @@ My practice is informed by the Hakomi method and draws on Focusing, attachment-b
 :::
 
 ::: split
-![[olivier-rouiller-portrait.webp]]
+![[olivier-rouiller-strasbourg.webp]]
 
 ## About me
 

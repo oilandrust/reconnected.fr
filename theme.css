@@ -748,6 +748,48 @@
   background: var(--color-bg-alt);
 }
 
+/* Full-body photos are framed as squares. Shift and zoom so the face
+   sits in the middle instead of the top of the frame. */
+[data-template="reconnected"] .rc-figure--square:has(img[src*="olivier-rouiller-strasbourg.webp"]) {
+  position: relative;
+}
+
+[data-template="reconnected"] .rc-figure--square:has(img[src*="olivier-rouiller-strasbourg.webp"]) picture {
+  position: absolute;
+  inset: 0;
+}
+
+[data-template="reconnected"] .rc-figure--square:has(img[src*="olivier-rouiller-strasbourg.webp"]) img {
+  position: absolute;
+  width: 140%;
+  height: auto;
+  max-width: none;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -46%);
+}
+
+@media (min-width: 861px) {
+  [data-template="reconnected"] .rc-figure--square:has(img[src*="olivier-rouiller.webp"]) {
+    position: relative;
+  }
+
+  [data-template="reconnected"] .rc-figure--square:has(img[src*="olivier-rouiller.webp"]) picture {
+    position: absolute;
+    inset: 0;
+  }
+
+  [data-template="reconnected"] .rc-figure--square:has(img[src*="olivier-rouiller.webp"]) img {
+    position: absolute;
+    width: 150%;
+    height: auto;
+    max-width: none;
+    left: 50%;
+    top: 50%;
+    transform: translate(-37%, -45%);
+  }
+}
+
 /* ------------------------------------------------------------------ */
 /* Checklist                                                           */
 /* ------------------------------------------------------------------ */

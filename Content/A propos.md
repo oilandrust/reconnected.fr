@@ -14,11 +14,11 @@ Je suis né en France et j'ai vécu 15 ans à l'étranger, en Allemagne et en Su
 
 Pendant 10 ans, j'ai travaillé comme ingénieur en informatique, notamment dans le secteur du jeu vidéo. Aujourd'hui, je continue de me former à l'accompagnement ; j'ai complété une licence en psychologie à l'Université de Strasbourg en 2026 et je suis également assistant aux formations du Hakomi Institute of California.
 
-![[olivier-rouiller-portrait.webp]]
+![[olivier-rouiller-strasbourg.webp]]
 :::
 
 ::: split
-![[olivier-rouiller-strasbourg.webp]]
+![[Nurturing a Green Seedling.png]]
 
 ## Pourquoi proposer cette thérapie?
 

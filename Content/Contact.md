@@ -10,7 +10,7 @@ seo:
 
 Je propose un **premier contact de 20 minutes gratuit par Zoom**, n'hésitez pas à réserver un appel. Je suis aussi disponible pour des séances par Zoom ou à mon cabinet à Strasbourg.
 
-![[public/content-assets/Assets/olivier-rouiller-strasbourg.webp]]
+![[Content/Assets/Nurturing a Green Seedling.png]]
 :::
 
 ::: contact

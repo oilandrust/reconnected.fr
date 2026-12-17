@@ -10,7 +10,7 @@ seo:
 
 I offer a **free 20-minute intro call on Zoom**, so feel free to book an appointment to find out if it would be a good fit to work together. You can also book a regular session online or in my office in Strasbourg.
 
-![[Content/Assets/olivier-rouiller-strasbourg.webp]]
+![[Content/Assets/Nurturing a Green Seedling.png]]
 :::
 
 ::: contact

@@ -76,7 +76,7 @@ Ma pratique est inspirée de la méthode Hakomi et nourrie par le Focusing, les 
 :::
 
 ::: split
-![[olivier-rouiller-portrait.webp]]
+![[olivier-rouiller-strasbourg.webp]]
 
 ## Qui suis-je ?
 
