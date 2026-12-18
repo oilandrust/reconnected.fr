@@ -44,6 +44,8 @@ export interface SiteConfig extends ContentConfig {
   analytics?: {
     /** GoatCounter count endpoint, e.g. https://example.goatcounter.com/count */
     goatcounter?: string;
+    /** Microsoft Clarity project id. */
+    clarity?: string;
     google?: string;
   };
   contact: {

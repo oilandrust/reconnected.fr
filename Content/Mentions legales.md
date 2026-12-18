@@ -61,7 +61,7 @@ L'ensemble des contenus de ce site (textes, photographies, visuels) est la propr
 - facturation : obligation légale ;
 - information sur les ateliers : votre consentement, retirable à tout moment.
 
-**Destinataires et sous-traitants :** Cal.com, Inc. (prise de rendez-vous), Formspree, Inc. (formulaire de contact), Stripe (paiement), Google (messagerie), GitHub (hébergement). Certains sont établis aux États-Unis ; les transferts sont encadrés par les clauses contractuelles types de la Commission européenne et/ou le Data Privacy Framework UE–États-Unis.
+**Destinataires et sous-traitants :** Cal.com, Inc. (prise de rendez-vous), Formspree, Inc. (formulaire de contact), Stripe (paiement), Google (messagerie), GitHub (hébergement), Microsoft Corporation (mesure d'audience via Clarity). Certains sont établis aux États-Unis ; les transferts sont encadrés par les clauses contractuelles types de la Commission européenne et/ou le Data Privacy Framework UE–États-Unis.
 
 **Durées de conservation :**
 
@@ -76,8 +76,9 @@ L'ensemble des contenus de ce site (textes, photographies, visuels) est la propr
 
 ## Cookies
 
-Ce site n'utilise **aucun cookie de mesure d'audience ni de publicité** et ne dépose lui-même aucun cookie soumis à consentement.
+La fréquentation est mesurée de deux façons :
 
-La fréquentation est mesurée avec **GoatCounter** (hébergé dans l'UE), sans cookies ni suivi publicitaire : seules des statistiques agrégées de pages vues sont collectées. Voir [goatcounter.com](https://www.goatcounter.com/).
+- **GoatCounter** (hébergé dans l'UE), sans cookies ni suivi publicitaire : seules des statistiques agrégées de pages vues sont collectées. Voir [goatcounter.com](https://www.goatcounter.com/).
+- **Microsoft Clarity**, qui dépose des cookies et enregistre des sessions de navigation (pages consultées, clics, mouvements) pour améliorer le site. Ces données sont traitées par Microsoft, aux États-Unis. Voir [clarity.microsoft.com](https://clarity.microsoft.com/).
 
 Sur la page [Contact](/contact/), le choix d'un type de rendez-vous charge l'agenda **Cal.com** (script tiers). Cal.com peut déposer ses propres cookies et, le cas échéant, vous demander votre consentement, selon sa politique de cookies. La page [Séances & tarifs](/seances-et-tarifs/) intègre une carte **Google Maps**, qui peut déposer ses propres cookies selon la politique de Google. Le formulaire de contact transmet votre message à **Formspree** au moment de l'envoi uniquement ; aucun script ni cookie Formspree n'est chargé sur le site.

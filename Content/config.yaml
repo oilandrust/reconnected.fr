@@ -10,9 +10,10 @@ brand: "Re-Connected"
 # Site icon (also mirrored to public/favicon.ico on sync).
 favicon: Assets/favicon.ico
 
-# Cookieless pageviews (EU-hosted). Empty / omit to disable.
+# Empty / omit a key to disable that tracker.
 analytics:
   goatcounter: "https://re-connected.goatcounter.com/count"
+  clarity: "zux80v0cfc"
 
 home: "Accueil.md"
 # The parent folder (~/Projects) is an Obsidian vault: keep asset lookup inside Content/.

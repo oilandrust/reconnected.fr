@@ -4,6 +4,7 @@ import { useEffect, type ReactNode } from 'react';
 import type { ContentManifest } from '@lefolio/engine/content';
 import { SiteProvider, useSite, type SiteConfig } from '../lib/site';
 import DevTweaks from '../components/DevTweaks';
+import Clarity from '../components/Clarity';
 import GoatCounter from '../components/GoatCounter';
 import Schema from '../components/Schema';
 import Header from './Header';
@@ -38,6 +39,7 @@ export default function SiteShell({
       <LegacyAnchorRedirect />
       <Schema manifest={manifest} />
       <GoatCounter />
+      <Clarity />
       <div className="rc-shell">
         <Header />
         <main id="contenu" className="rc-main">
